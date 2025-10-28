@@ -38,11 +38,17 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-barcode-scanner",
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_SUPABASE_URL": "https://kgdylvfflcjdicirlycf.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtnZHlsdmZmbGNqZGljaXJseWNmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjAwNTU4MTEsImV4cCI6MjA3NTYzMTgxMX0.26YEBBNN-uTe-UYd-pqDAFYqd26gA425Ea9LT-pCS7g"
     }
   }
 }
